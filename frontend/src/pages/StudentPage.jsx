@@ -14,6 +14,7 @@ function StudentPage() {
 
   const loadStudents = async () => {
     const data = await getStudents();
+    console.log(data);
     setStudents(data);
   };
 
